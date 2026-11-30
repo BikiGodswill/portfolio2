@@ -159,7 +159,7 @@ export default function Navbar() {
               whileHover={{ scale: 1.03 }}
               whileTap={{ scale: 0.97 }}
             >
-              Hire Me
+              Email
             </motion.a>
 
             {/* Hamburger */}

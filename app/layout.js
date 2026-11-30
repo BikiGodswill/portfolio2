@@ -9,10 +9,25 @@ export const metadata = {
   authors: [{ name: NAME, url: SITE_URL }],
   creator: NAME,
   alternates: { canonical: "/" },
-  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-image-preview": "large" } },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large" },
+  },
   icons: { icon: "/favicon.png", apple: "/favicon.png" },
-  openGraph: { type: "website", url: "/", siteName: NAME, locale: "en_US", title: TITLE, description: DESCRIPTION },
-  twitter: { card: "summary_large_image", title: TITLE, description: DESCRIPTION },
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: NAME,
+    locale: "en_US",
+    title: TITLE,
+    description: DESCRIPTION,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: TITLE,
+    description: DESCRIPTION,
+  },
 };
 
 export const viewport = { themeColor: "#0A0A0F" };
